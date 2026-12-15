@@ -1,0 +1,16 @@
+{
+  "coin": "DOGE",
+  "inputs": [
+    {
+      "txid": "<64 hex chars>",
+      "vout": 0,
+      "prev_tx": "<raw hex of the transaction you are spending>"
+    }
+  ],
+  "outputs": [
+    {
+      "address": "D<recipient>",
+      "amount": 100000000
+    }
+  ]
+}

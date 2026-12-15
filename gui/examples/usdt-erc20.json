@@ -1,0 +1,10 @@
+{
+  "coin": "USDT-ERC20",
+  "chainId": 1,
+  "nonce": 0,
+  "to": "0x<recipient>",
+  "gas": 100000,
+  "maxFeePerGas": "30000000000",
+  "maxPriorityFeePerGas": "1000000000",
+  "amount": "25000000"
+}

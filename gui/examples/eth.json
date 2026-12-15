@@ -1,0 +1,10 @@
+{
+  "coin": "ETH",
+  "chainId": 1,
+  "nonce": 0,
+  "to": "0x<recipient>",
+  "gas": 21000,
+  "maxFeePerGas": "30000000000",
+  "maxPriorityFeePerGas": "1000000000",
+  "value": "10000000000000000"
+}
