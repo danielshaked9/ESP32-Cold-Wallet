@@ -1,0 +1,16 @@
+{
+  "coin": "BCH",
+  "inputs": [
+    {
+      "txid": "<64 hex chars>",
+      "vout": 0,
+      "amount": 100000
+    }
+  ],
+  "outputs": [
+    {
+      "address": "bitcoincash:<recipient>",
+      "amount": 90000
+    }
+  ]
+}

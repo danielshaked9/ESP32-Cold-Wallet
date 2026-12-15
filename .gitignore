@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pio/
+dist/
+experiments/
+gui/accounts.json
+gui/history.json
+gui/last_signed.json
+gui/transactions/
+gui/backups/
+network/nano_work
