@@ -65,4 +65,3 @@ backups/         keys removed from the board, encrypted
 
 A key backup opens only with its PIN **and the same board**, which holds a second secret.
 Erasing the board's flash makes every backup useless.
->>>>>>> main
