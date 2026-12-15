@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# ESP32-Cold-Wallet
-=======
 # ESP32 cold wallet
 
 ```
